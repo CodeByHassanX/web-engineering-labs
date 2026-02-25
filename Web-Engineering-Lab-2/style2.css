@@ -1,0 +1,75 @@
+         * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body {
+            scroll-behavior: smooth; 
+        }
+        nav {
+            background: #222;
+            padding: 15px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: orange;
+        }
+        section {
+            height: 100vh;
+            padding-top: 80px;  
+            text-align: center;
+        }
+        #home {
+            background: #f4f4f4;
+        }
+        #about {
+            background: #dfe6e9;
+        }
+        #contact {
+            background: #b2bec3;
+        }
+        #services {
+            background: #636e72;
+            color: white;
+        }
+        #portfolio {
+            background: #2d3436;
+            color: white;
+        }
+        h1 {
+            margin-top: 50px;
+            font-size: 40px;
+        }
+        p {
+            margin-top: 20px;
+            font-size: 20px;
+        }
+        form {
+            margin-top: 30px;
+        }
+        input, textarea {
+            width: 250px;
+            padding: 10px;
+            margin: 10px;
+        }
+        button {
+            padding: 10px 20px;
+            background: orange;
+            border: none;
+            cursor: pointer;
+        }

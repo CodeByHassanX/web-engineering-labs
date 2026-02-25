@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regestiration form</title>
+</head>
+<body>
+    <h2 style="text-align:center; color:red;">Regestiration form</h2>
+    <form action="post">
+  <table border="1"  width="600" align="center" cellpadding="8">
+        <tr>
+            <td>Name:</td>
+            <td><input type="text" placeholder="Enter your Name" name="name"></td>
+        </tr>
+
+        <tr>
+            <td>Email:</td>
+            <td><input type="email" placeholder="Enter your Email"  name="email"></td>
+        </tr>
+
+        <tr>
+            <td>Password:</td>
+            <td><input type="password" placeholder="Enter your Password"  name="password"></td>
+        </tr>
+        <tr>
+            <td>Address:</td>
+            <td><input type="address" placeholder="Enter your complete Address"  name="address"></td>
+        </tr>
+        <tr>
+            <td>Country:</td>
+            <td>
+                <select name="country" >
+                    <option>Country</option>
+                    <option>Pakistan</option>
+                    <option>Turkey</option>
+                    <option>UK</option>
+                </select>
+            </td>
+        </tr>
+         <tr>
+            <td>Gender:</td>
+            <td>
+                <input type="radio" name="gender" value="male"> Male
+                <input type="radio" name="gender" value="female"> Female
+            </td>
+        </tr>
+            <tr>
+            <td>Hobbies:</td>
+            <td>
+
+                <input type="checkbox" name="Reading"> Reading <br>
+                <input type="checkbox" name="Listening Music"> Listening Music<br>
+             <input type="checkbox" name="gardening"> Gardening<br>
+              <input type="checkbox" name="Swimming"> Swimming<br>
+              <input type="checkbox" name="Athletics"> Athletics <br>
+            <small>Check all that apply</small></td>
+        </tr>
+        <tr>
+    <td>Your Website</td>
+       <td>
+            http:// <input type="text" placeholder="provide your website URL if exists" size="25">
+        </td>
+        </tr>
+          <tr>
+        <td>OTHER INFORMATION ABOUT YOU</td>
+        <td>
+            <textarea rows="6" cols="40" placeholder="write any other information that is not present here"></textarea>
+        </td>
+    </tr>
+       <tr>
+        <th colspan="2">SEND DETAILS</th>
+    </tr>
+
+    <tr>
+        <td colspan="2" align="center">
+            <input type="submit" value="SEND">
+            <input type="reset" value="RESET">
+        </td>
+    </tr>
+
+  </table>
+    
+
+    </form>
+</body>
+</html>
