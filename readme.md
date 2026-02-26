@@ -22,9 +22,22 @@ This laboratory focuses on CSS styling and layout techniques, demonstrating:
 - **Task 2**: Single-Page Website with Navigation - Fixed navigation bar, smooth scrolling, and section-based design
 - **Task 3**: Navigation Menu Variations - Multiple horizontal menu styles with different hover effects and active states
 
+### Lab 3: JavaScript Fundamentals
+**Location**: [`Web-Engineering-Lab-3/`](Web-Engineering-Lab-3/)
+
+This laboratory introduces JavaScript programming and DOM manipulation, featuring:
+- **Task 1**: JavaScript Inclusion Methods - Three ways to include JavaScript in HTML (head, body, external file)
+- **Task 2**: Adding Two Numbers - Simple input/output program using parseFloat() for number conversion
+- **Task 3**: JavaScript Operators - Demonstration of assignment operators (+=, -=, *=, /=)
+- **Task 4**: Calculator with Switch - Basic arithmetic calculator using switch statement
+- **Task 5**: Dynamic Dropdown - DOM manipulation to populate select elements from arrays
+- **Task 6**: Student Grade Sheet - Grade calculation system with percentage and grade assignment
+- **Task 7**: Calculator with Function Objects - Calculator using functions as first-class citizens in objects
+
 ## Technologies Covered
 - HTML5
 - CSS3 (Flexbox, Positioning, Transitions, Responsive Design)
+- JavaScript (ES6+, DOM Manipulation, Event Handling)
 
 ## Getting Started
 
