@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 7: Async Await</title>
+</head>
+
+<body>
+    <h1>Task 7: Async Await</h1>
+    <script>
+        function getDataWithPromise() {
+            return new Promise((resolve, reject) => {
+                setTimeout(() => {
+                    let success = true;
+
+                    if (success) {
+                        resolve({ id: 101, course: "Web Engineering" });
+                    } else {
+                        reject("Error: Failed to fetch data.");
+                    }
+                }, 2000);
+            });
+        }
+        async function fetchAndProcessData() {
+            console.log("Calling async function...");
+
+            try {
+                let data = await getDataWithPromise();
+                console.log("Async/Await Success! Data:", data);
+
+            } catch (error) {
+                console.log("Async/Await Error caught:", error);
+            }
+        }
+        fetchAndProcessData();
+    </script>
+</body>
+
+</html>

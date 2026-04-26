@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 3 - Dropdown to Textbox</title>
+</head>
+<body>
+    <span id="container">
+        <select id="dropdown">
+            <option>First</option>
+            <option>Second</option>
+            <option>Third</option>
+        </select>
+        <button id="addBtn" onclick="handleAddClick()">Add Option</button>
+        <input type="text" id="newOptionText" placeholder="Enter new option" style="display:none;" onkeypress="if(event.key==='Enter')addOption()">
+    </span>
+
+    <script>
+        function handleAddClick() {
+            var input = document.getElementById("newOptionText");
+            
+            if (!input.value) {
+                input.style.display = "inline-block";
+                input.focus();
+            } else {
+                addOption();
+            }
+        }
+        
+        function addOption() {
+            var dropdown = document.getElementById("dropdown");
+            var newOptionText = document.getElementById("newOptionText").value;
+            if (newOptionText) {
+                var newOption = document.createElement("option");
+                newOption.text = newOptionText;
+                dropdown.add(newOption);
+                document.getElementById("newOptionText").value = "";
+                document.getElementById("newOptionText").style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>

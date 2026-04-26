@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 4 - Sign Up Form Validation</title>
+    <style>
+        table {
+            border-collapse: collapse;
+        }
+        td {
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Sign Up Form</h2>
+    
+    <!-- Error message area -->
+    <div id="errorMessage" style="color: red; margin-bottom: 10px;"></div>
+
+    <!-- Form starts here -->
+    <form id="signupForm">
+        <table>
+            <tr>
+                <td>Name:</td>
+                <td><input type="text" id="name"></td>
+            </tr>
+            <tr>
+                <td>Gender:</td>
+                <td>
+                    <input type="radio" name="gender" value="Male"> Male
+                    <input type="radio" name="gender" value="Female"> Female
+                </td>
+            </tr>
+            <tr>
+                <td>Email:</td>
+                <td><input type="text" id="email"></td>
+            </tr>
+            <tr>
+                <td>Address:</td>
+                <td><textarea id="address"></textarea></td>
+            </tr>
+            <tr>
+                <td>Login ID:</td>
+                <td><input type="text" id="loginId"></td>
+            </tr>
+            <tr>
+                <td>Password:</td>
+                <td><input type="password" id="password"></td>
+            </tr>
+            <tr>
+                <td>Agreed with Policy:</td>
+                <td><input type="checkbox" id="policy"></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>
+                    <button type="submit">Submit</button>
+                    <button type="reset">Reset</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+
+    <script>
+        // Get the form element
+        const form = document.getElementById("signupForm");
+        
+        // When form is submitted, run validation
+        form.addEventListener("submit", function(event) {
+            // Stop form from sending data
+            event.preventDefault();
+            
+            // Check if all fields are filled
+            validateForm();
+        });
+
+        // Function to check if a field is empty
+        function isEmpty(text) {
+            return text === "";
+        }
+
+        // Function to validate all form fields
+        function validateForm() {
+            // Get error message div
+            let errorMsg = "";
+            
+            // Check Name
+            let name = document.getElementById("name").value;
+            if (isEmpty(name)) {
+                errorMsg = "Please enter Name";
+            }
+            
+            // Check Gender
+            let gender = document.querySelector('input[name="gender"]:checked');
+            if (!gender && errorMsg === "") {
+                errorMsg = "Please select Gender";
+            } else if (!gender) {
+                errorMsg = errorMsg + ", Gender";
+            }
+            
+            // Check Email
+            let email = document.getElementById("email").value;
+            if (isEmpty(email) && errorMsg === "") {
+                errorMsg = "Please enter Email";
+            } else if (isEmpty(email)) {
+                errorMsg = errorMsg + ", Email";
+            }
+            
+            // Check Address
+            let address = document.getElementById("address").value;
+            if (isEmpty(address) && errorMsg === "") {
+                errorMsg = "Please enter Address";
+            } else if (isEmpty(address)) {
+                errorMsg = errorMsg + ", Address";
+            }
+            
+            // Check Login ID
+            let loginId = document.getElementById("loginId").value;
+            if (isEmpty(loginId) && errorMsg === "") {
+                errorMsg = "Please enter Login ID";
+            } else if (isEmpty(loginId)) {
+                errorMsg = errorMsg + ", Login ID";
+            }
+            
+            // Check Password
+            let password = document.getElementById("password").value;
+            if (isEmpty(password) && errorMsg === "") {
+                errorMsg = "Please enter Password";
+            } else if (isEmpty(password)) {
+                errorMsg = errorMsg + ", Password";
+            }
+            
+            // Check Policy
+            let policy = document.getElementById("policy").checked;
+            if (!policy && errorMsg === "") {
+                errorMsg = "Please agree to Policy";
+            } else if (!policy) {
+                errorMsg = errorMsg + ", Policy";
+            }
+            
+            // Show error message
+            let errorDiv = document.getElementById("errorMessage");
+            errorDiv.textContent = errorMsg;
+        }
+    </script>
+</body>
+</html>

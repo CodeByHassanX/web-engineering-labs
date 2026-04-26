@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 1</title>
+</head>
+<body>
+    <h1>Task 1</h1>
+
+    <script>
+        let person = {
+            name: "shah",
+            age: 20,
+            city: "mardan"
+        };
+
+        document.write("<table border='1'>");
+        document.write("<tr><th>Key</th><th>Value</th></tr>");
+
+        for (let key in person) {
+            document.write("<tr>");
+            document.write("<td>" + key + "</td>");
+            document.write("<td>" + person[key] + "</td>");
+            document.write("</tr>");
+        }
+
+        document.write("</table>");
+    </script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 6: Promises</title>
+</head>
+<body>
+    <h1>Task 6: Promises</h1>
+    <script>
+function getDataWithPromise() {
+    return new Promise((resolve, reject) => {
+        console.log("Fetching data with Promise...");
+        
+        setTimeout(() => {
+            let success = true;
+            
+            if (success) {
+                let sampleData = { id: 101, course: "Web Engineering" };
+                resolve(sampleData);
+            } else {
+                reject("Error: Failed to fetch data.");
+            }
+        }, 2000);
+    });
+}
+
+getDataWithPromise()
+    .then((data) => {
+        console.log("Promise Resolved! Data:", data);
+    })
+    .catch((error) => {
+        console.log("Promise Rejected! Error:", error);
+    });
+    </script>
+</body>
+</html>

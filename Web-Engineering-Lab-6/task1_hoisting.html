@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 1: Hoisting</title>
+</head>
+
+<body>
+    <h1>Task 1: Hoisting</h1>
+    <script>
+        console.log("var before declaration:", myVar);
+        var myVar = 10;
+        console.log("var after declaration:", myVar);
+
+        try {
+            console.log("let before declaration:", myLet);
+        } catch (error) {
+            console.log("let error:", error.message);
+        }
+        let myLet = 20;
+
+        try {
+            console.log("const before declaration:", myConst);
+        } catch (error) {
+            console.log("const error:", error.message);
+        }
+        const myConst = 30;
+    </script>
+</body>
+
+</html>
